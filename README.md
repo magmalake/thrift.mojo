@@ -362,10 +362,6 @@ pixi add "mojo-compiler==1.3.0" "https://forge.mojolang.org::thrift"
 
 Keep the `https://forge.mojolang.org::` part: conda-forge has a different package called `thrift`.
 
-[mojoshelf](https://mojoshelf.org) has `thrift-mojo` 0.2.5, which `pixi shelf add thrift-mojo`
-builds from source. Use one or the other in a project: they install
-the same files.
-
 As a pixi git dependency:
 
 ```toml
